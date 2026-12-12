@@ -43,7 +43,7 @@ Align a film or series with its source work (source text against subtitles and s
 - **Revisions on the plan** (2026-11-02, Philippe's review stop 2): five subagents, one per part, each with `work/<pair>/script/revision.md` (the brief) and a word and still budget; then a fact-check subagent on the changed lines only (`judge-rev.json`). Version 1 is kept in `work/<pair>/script/v1/`. On air, no database vocabulary (record, sources, data, cue...): the grounding stays in the refs, invisible.
 - Strangelove script (2026-11-02): `script` in five parts (about 11,300 words, about 4 $ with the cache read), then `judge` (16 issues, all applied). A first single-part attempt at effort high spent its 64k output on thinking and wrote nothing (about 3.3 $ lost): keep the parts small and the effort at medium.
 
-- Key: `ANTHROPIC_API_KEY` from `~/Code/fastapi-text2sql/.env` (Philippe's Individual Org, monthly Max plan credit), never printed. API facts: `TEXT2SQL_API_KEY` from `~/Code/text2sql-eval/.env`, green colour over Tailscale by default (`S2S_API_BASE` to change).
+- Key: `ANTHROPIC_API_KEY` from `~/Code/fastapi-text2sql/.env` (Philippe's Individual Org, monthly Max plan credit), never printed. API facts: `TEXT2SQL_API_KEY` from `~/Code/text2sql-eval/.env`, the instance serving the clients over Tailscale by default (brown, 8189, since 2026-12-12) (`S2S_API_BASE` to change).
 - Strangelove: corpus 205k tokens; compare 60k output tokens (2.85 $ with a cache write), outline 27k (2.30 $). With the cache read, a rerun of either pass costs about its output alone.
 - Outputs under `work/<pair>/review/`: `corpus.txt`, `compare.json`, `outline.json`, their `.check.json` (usage, unknown ids, copied runs), `stop1.md`.
 
